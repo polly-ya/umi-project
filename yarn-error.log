@@ -1,0 +1,63 @@
+Arguments: 
+  C:\Program Files\nodejs\node.exe C:\Users\chen_sw\AppData\Roaming\npm\node_modules\yarn\bin\yarn.js
+
+PATH: 
+  C:\Program Files\Common Files\Oracle\Java\javapath;D:\Program Files\Java\jdk-11\bin;D:\Python\Python311\;"C:\Users\chen_sw\AppData\Local\Android\Sdk\tools\bin;C:\Users\chen_sw\AppData\Local\Android\Sdk\tools;C:\Users\chen_sw\AppData\Local\Android\Sdk\emulator;C:\Users\chen_sw\AppData\Local\Android\Sdk\platform-tools;C:\Python39\Scripts\;C:\Python39\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell";C:\Windows\System32;".;D:\Program Files\Java\jdk-17\bin;D:\Program Files\Java\jdk-17\jre\bin";C:\ProgramData\chocolatey\bin;C:\Users\chen_sw\AppData\Roaming\nvm;C:\Program Files\nodejs;D:\Xftp\;D:\微信web开发者工具\dll;D:\Mysql\mysql-8.4.2\bin;D:\Xshell\;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;D:\Program Files\OpenSSL-Win64\bin;C:\Program Files\Git\mingw64\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;d:\Programs\cursor\resources\app\bin;d:\Programs\cursor\resources\app\bin;C:\Users\chen_sw\.pyenv\pyenv-win\bin;C:\Users\chen_sw\.pyenv\pyenv-win\shims;D:\Python\Python311\Scripts\;D:\Python\Python311\;C:\Users\chen_sw\.cargo\bin;C:\Users\chen_sw\AppData\Local\Microsoft\WindowsApps;D:\flutter_windows_3.7.6-stable\flutter\bin;C:\tools\dart-sdk\bin;C:\Users\chen_sw\AppData\Roaming\Pub\Cache\bin;C:\tools\dart-sdk;D:\Program Files\JetBrains\PyCharm 2023.1.2\bin;D:\IntelliJ IDEA 2023.1.2\bin;C:\Users\chen_sw\AppData\Roaming\npm;C:\Users\chen_sw\AppData\Roaming\nvm;C:\Program Files\nodejs;D:\Programs\Microsoft VS Code\bin;D:\JetBrains\WebStorm 2024.2.1\bin;;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Program Files\Git\mingw64\bin;".;D:\Program Files\Java\jdk-17\bin;D:\Program Files\Java\jdk-17\jre\bin";;C:\Users\chen_sw\AppData\Local\Microsoft\WindowsApps;D:\Programs\cursor\resources\app\bin;c:\Users\chen_sw\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand
+
+Yarn version: 
+  1.22.10
+
+Node version: 
+  18.20.4
+
+Platform: 
+  win32 x64
+
+Trace: 
+  Error: connect ETIMEDOUT 104.16.29.34:443
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1555:16)
+
+npm manifest: 
+  {
+    "private": true,
+    "author": "qiuhongjing <qiuhongjing20250711>",
+    "scripts": {
+      "dev": "max dev",
+      "build": "max build",
+      "format": "prettier --cache --write .",
+      "prepare": "husky",
+      "postinstall": "max setup",
+      "setup": "max setup",
+      "start": "npm run dev"
+    },
+    "dependencies": {
+      "@ant-design/icons": "^5.0.1",
+      "@ant-design/pro-components": "^2.4.4",
+      "@babel/core": "7.8.0",
+      "@umijs/max": "^4.4.11",
+      "antd": "^5.4.0",
+      "dva": "2.5.0-beta.1",
+      "rc-field-form": "1.22.0",
+      "react": "17.x",
+      "react-dom": "17.x",
+      "stylelint": "14.0.0"
+    },
+    "devDependencies": {
+      "@types/react": "^18.0.33",
+      "@types/react-dom": "^18.0.11",
+      "@umijs/plugins": "^4.4.11",
+      "husky": "^9",
+      "lint-staged": "^13.2.0",
+      "prettier": "^2.8.7",
+      "prettier-plugin-organize-imports": "^3.2.2",
+      "prettier-plugin-packagejson": "^2.4.3",
+      "typescript": "^5.0.3",
+      "webpack": "^5.20.0"
+    }
+  }
+
+yarn manifest: 
+  No manifest
+
+Lockfile: 
+  No lockfile
